@@ -14,29 +14,36 @@ FONT = ("-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', "
         "'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif")
 MONO = "'SF Mono', ui-monospace, Menlo, 'Cascadia Code', Consolas, monospace"
 
-# Cores de sistema da Apple (versões de modo escuro e claro)
+# Monocromático, igual ao site (preto, branco, prata). Verde só para "disponível/ok".
 THEMES = {
     "dark": dict(
-        canvas="#0a0a0f", text="#f5f5f7", muted="#a1a1a6", faint="#6e6e73",
-        glass="rgba(255,255,255,0.055)", glass2="rgba(255,255,255,0.08)",
-        rim_a="rgba(255,255,255,0.30)", rim_b="rgba(255,255,255,0.04)",
-        sheen="rgba(255,255,255,0.10)", shadow="rgba(0,0,0,0.45)",
-        blob_op=0.55, chip="rgba(255,255,255,0.08)", chip_rim="rgba(255,255,255,0.14)",
-        blue="#0A84FF", indigo="#5E5CE6", purple="#BF5AF2", pink="#FF375F",
-        orange="#FF9F0A", green="#30D158", teal="#64D2FF",
-        term="rgba(10,10,14,0.55)", screen="#15151b",
-        label="rgba(255,255,255,0.78)", chip_text="#e5e5ea",
+        canvas="#000000", text="#f5f5f7", muted="#a1a1a6", faint="#6e6e73",
+        glass="rgba(255,255,255,0.045)", glass2="rgba(255,255,255,0.065)",
+        rim_a="rgba(255,255,255,0.28)", rim_b="rgba(255,255,255,0.04)",
+        sheen="rgba(255,255,255,0.08)", shadow="rgba(0,0,0,0.6)",
+        blob_op=0.16, chip="rgba(255,255,255,0.07)", chip_rim="rgba(255,255,255,0.13)",
+        # manchas de luz em tons de cinza
+        blue="#ffffff", indigo="#8e8e93", purple="#d2d2d7", pink="#aeaeb2",
+        orange="#c7c7cc", teal="#e5e5ea", green="#30D158",
+        acc1="#ffffff", acc2="#8e8e93", acc3="#e5e5ea",
+        sq1="#4a4a4d", sq2="#1c1c1e", metal1="#ffffff", metal2="#8e8e93",
+        btn_bg="#f5f5f7", btn_fg="#000000",
+        term="rgba(12,12,14,0.7)", screen="#111113",
+        label="#a1a1a6", chip_text="#d2d2d7", dock="#1c1c1e",
     ),
     "light": dict(
         canvas="#f5f5f7", text="#1d1d1f", muted="#6e6e73", faint="#a1a1a6",
-        glass="rgba(255,255,255,0.55)", glass2="rgba(255,255,255,0.70)",
-        rim_a="rgba(255,255,255,0.95)", rim_b="rgba(0,0,0,0.06)",
-        sheen="rgba(255,255,255,0.65)", shadow="rgba(30,30,60,0.10)",
-        blob_op=0.38, chip="rgba(255,255,255,0.75)", chip_rim="rgba(0,0,0,0.07)",
-        blue="#007AFF", indigo="#5856D6", purple="#AF52DE", pink="#FF2D55",
-        orange="#FF9500", green="#28A745", teal="#32ADE6",
-        term="rgba(255,255,255,0.62)", screen="#ffffff",
-        label="#007AFF", chip_text="#6e6e73",
+        glass="rgba(255,255,255,0.6)", glass2="rgba(255,255,255,0.78)",
+        rim_a="rgba(255,255,255,0.95)", rim_b="rgba(0,0,0,0.07)",
+        sheen="rgba(255,255,255,0.65)", shadow="rgba(0,0,0,0.10)",
+        blob_op=0.55, chip="rgba(255,255,255,0.8)", chip_rim="rgba(0,0,0,0.08)",
+        blue="#d2d2d7", indigo="#c7c7cc", purple="#e5e5ea", pink="#d1d1d6",
+        orange="#dcdce0", teal="#e8e8ed", green="#28A745",
+        acc1="#1d1d1f", acc2="#8e8e93", acc3="#3a3a3c",
+        sq1="#3a3a3c", sq2="#000000", metal1="#3a3a3c", metal2="#000000",
+        btn_bg="#1d1d1f", btn_fg="#ffffff",
+        term="rgba(255,255,255,0.7)", screen="#ffffff",
+        label="#6e6e73", chip_text="#3a3a3c", dock="#1d1d1f",
     ),
 }
 
@@ -54,7 +61,7 @@ def defs_common(t, uid):
     <stop offset="0" stop-color="{t['sheen']}"/><stop offset="0.35" stop-color="rgba(255,255,255,0)"/>
   </linearGradient>
   <linearGradient id="accent{uid}" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="{t['blue']}"/><stop offset="0.55" stop-color="{t['purple']}"/><stop offset="1" stop-color="{t['pink']}"/>
+    <stop offset="0" stop-color="{t['acc1']}"/><stop offset="0.55" stop-color="{t['acc2']}"/><stop offset="1" stop-color="{t['acc3']}"/>
   </linearGradient>
   <filter id="blur{uid}" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
   <filter id="shadow{uid}" x="-20%" y="-20%" width="140%" height="160%">
@@ -124,7 +131,7 @@ def eyebrow(t, x, y, s, anchor="start"):
 
 def traffic_lights(x, y):
     return "".join(f'<circle cx="{x + i * 20}" cy="{y}" r="6" fill="{c}"/>'
-                   for i, c in enumerate(["#FF5F57", "#FEBC2E", "#28C840"]))
+                   for i, c in enumerate(["rgba(128,128,128,0.45)"] * 3))
 
 
 def squircle(x, y, s, c1, c2, uid, key, inner=""):
@@ -144,49 +151,51 @@ def write(name, theme, content):
 # ---------------------------------------------------------------- peças
 
 def hero(theme):
-    t, uid, h = THEMES[theme], "h", 380
-    title = ("Olá, eu sou Cayo. Crio sites sob medida. Desenvolvedor web, "
-             "estudante de cibersegurança, São Paulo. Disponível para novos projetos.")
-    icon = (f'<text x="60" y="73" font-size="40" font-weight="700" fill="#fff" text-anchor="middle" '
+    t, uid, h = THEMES[theme], "h", 400
+    title = ("Seu negócio merece um site à altura. Sites e sistemas sob medida, rápidos, bonitos e seguros. "
+             "Orçamento em um minuto e conversa gratuita. Cayo, desenvolvedor web, São Paulo.")
+    logo_fg = "#000" if theme == "dark" else "#fff"
+    icon = (f'<text x="60" y="73" font-size="40" font-weight="700" fill="{logo_fg}" text-anchor="middle" '
             f'class="mono" letter-spacing="-2">&lt;/&gt;</text>')
     body = f"""
-{backdrop(t, h, uid, [(140, 60, 190, "blue"), (520, 330, 200, "purple"), (820, 90, 170, "pink"), (300, 300, 120, "teal")])}
+{backdrop(t, h, uid, [(450, -40, 260, "blue"), (850, 120, 160, "indigo"), (60, 330, 170, "purple")])}
+<g opacity="{'0.07' if theme == 'dark' else '0.05'}" stroke="{t['text']}" stroke-width="0.6">
+{''.join(f'<line x1="{x}" y1="0" x2="{x}" y2="{h}"/>' for x in range(30, W, 60))}
+{''.join(f'<line x1="0" y1="{y}" x2="{W}" y2="{y}"/>' for y in range(20, h, 60))}
+</g>
 {glass(t, uid, 24, 24, W - 48, h - 48, 26)}
-<rect x="60" y="56" width="262" height="34" rx="17" fill="{t['chip']}" stroke="{t['chip_rim']}"/>
-<circle class="pulse" cx="80" cy="73" r="5" fill="{t['green']}"/>
-<circle cx="80" cy="73" r="5" fill="{t['green']}"/>
-{text(94, 78, "Disponível para novos projetos", 14, t['text'], 550)}
-{text(58, 172, "Olá, eu sou Cayo.", 54, t['text'], 700, ls=-1.6)}
-<text x="58" y="236" font-size="54" font-weight="700" fill="url(#accent{uid})" letter-spacing="-1.6">Crio sites sob medida.</text>
-{text(60, 290, "Desenvolvedor web", 17, t['muted'], 500)}
-<circle cx="225" cy="284" r="2.2" fill="{t['faint']}"/>
-{text(238, 290, "Estudante de cibersegurança", 17, t['muted'], 500)}
-<circle cx="478" cy="284" r="2.2" fill="{t['faint']}"/>
-{text(491, 290, "São Paulo", 17, t['muted'], 500)}
-<g filter="url(#shadow{uid})">{squircle(716, 58, 120, t['blue'], t['indigo'], uid, "hero", icon)}</g>
+<rect x="60" y="58" width="292" height="34" rx="17" fill="{t['chip']}" stroke="{t['chip_rim']}"/>
+<circle class="pulse" cx="80" cy="75" r="5" fill="{t['green']}"/>
+<circle cx="80" cy="75" r="5" fill="{t['green']}"/>
+{text(94, 80, "Agenda aberta para novos projetos", 14, t['text'], 550)}
+{text(58, 178, "Seu negócio merece", 56, t['text'], 700, ls=-2.2)}
+{text(58, 244, "um site", 56, t['text'], 700, ls=-2.2)}
+<text x="262" y="244" font-size="62" font-style="italic" style="font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif" fill="url(#accent{uid})" letter-spacing="-1">à altura.</text>
+{text(60, 298, "Sites e sistemas sob medida, rápidos, bonitos e seguros de verdade.", 17, t['muted'], 450)}
+{text(60, 336, "CAYO · DEV WEB · SÃO PAULO", 12.5, t['faint'], 600, ls=1.6, cls="mono")}
+<g filter="url(#shadow{uid})">{squircle(716, 58, 120, t['metal1'], t['metal2'], uid, "hero", icon)}</g>
 """
     write("hero", theme, svg(t, h, body, uid, title))
 
 
 def button(theme, name, label, primary):
     t, uid = THEMES[theme], "b" + name
-    w, h = (232, 58) if primary else (232, 58)
+    tw = len(label) * 9.4
+    w, h = int(tw + 92), 58
     if primary:
-        fill = f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{(h - 2) / 2}" fill="url(#accent{uid})"/>'
-        fill = f"""<defs><linearGradient id="btn{uid}" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="{t['blue']}"/><stop offset="1" stop-color="{t['indigo']}"/></linearGradient></defs>
-<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{(h - 2) / 2}" fill="url(#btn{uid})"/>
-<rect x="1" y="1" width="{w - 2}" height="{(h - 2) / 2}" rx="{(h - 2) / 4}" fill="rgba(255,255,255,0.14)"/>"""
-        color = "#ffffff"
+        fill = (f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{(h - 2) / 2}" fill="{t["btn_bg"]}"/>'
+                f'<rect x="1" y="1" width="{w - 2}" height="{(h - 2) / 2}" rx="{(h - 2) / 4}" fill="rgba(255,255,255,0.10)"/>')
+        color = t["btn_fg"]
     else:
         fill = (f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{(h - 2) / 2}" fill="{t["glass2"]}"/>'
                 f'<rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="{(h - 3) / 2}" fill="none" stroke="url(#rim{uid})"/>')
         color = t["text"]
+    ax = w / 2 + tw / 2 + 2
     content = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}">
 <title>{escape(label)}</title><defs>{defs_common(t, uid)}</defs>{STYLE}
 {fill}
 {text(w / 2 - 10, h / 2 + 6, label, 17, color, 600, "middle")}
-<path d="M{w / 2 + 62} {h / 2 - 5} l5 5 l-5 5" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M{ax} {h / 2 - 5} l5 5 l-5 5" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 """
     (OUT / f"btn-{name}-{theme}.svg").write_text(content, encoding="utf-8")
@@ -222,7 +231,7 @@ def services(theme):
         inner = (f'<g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" '
                  f'stroke-linecap="round" stroke-linejoin="round">{ICON_PATHS[ic]}</g>')
         cards.append(glass(t, uid, x, y, cw, ch, 20, fill=t["glass2"], shadow=False))
-        cards.append(squircle(x + 24, y + 24, 44, t[c1], t[c2], uid, str(n), inner))
+        cards.append(squircle(x + 24, y + 24, 44, t["sq1"], t["sq2"], uid, str(n), inner))
         cards.append(text(x + 24, y + 104, name, 18.5, t["text"], 650, ls=-0.3))
         cards.append(text(x + 24, y + 131, l1, 14.5, t["muted"]))
         cards.append(text(x + 24, y + 152, l2, 14.5, t["muted"]))
@@ -249,8 +258,8 @@ def project(theme):
     rows = []
     for i, f in enumerate(feats):
         y = 222 + i * 31
-        rows.append(f'<circle cx="74" cy="{y - 5}" r="9" fill="{t["green"]}" opacity="0.16"/>'
-                    f'<path d="M70 {y - 5} l3 3 l5 -6" fill="none" stroke="{t["green"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+        rows.append(f'<circle cx="74" cy="{y - 5}" r="9" fill="{t["text"]}" opacity="0.08"/>'
+                    f'<path d="M70 {y - 5} l3 3 l5 -6" fill="none" stroke="{t["text"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
         rows.append(text(92, y, f, 15, t["text"], 450))
     chips, cx = [], 64
     for c in ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Playwright"]:
@@ -273,18 +282,18 @@ def project(theme):
 <text x="{px + pw / 2}" y="{py + 131}" font-size="13" font-weight="700" fill="#f3ebe0" text-anchor="middle" font-family="Georgia, serif">C</text>
 {text(px + pw / 2, py + 210, "Você está convidado", 15, t['text'], 650, "middle")}
 {text(px + pw / 2, py + 232, "para celebrar o nosso dia", 12.5, t['muted'], 400, "middle")}
-<rect x="{px + 30}" y="{py + 256}" width="{pw - 60}" height="38" rx="19" fill="{t['blue']}"/>
+<rect x="{px + 30}" y="{py + 256}" width="{pw - 60}" height="38" rx="19" fill="#293e31"/>
 {text(px + pw / 2, py + 280, "Confirmar presença", 13.5, "#fff", 600, "middle")}
-{text(px + pw / 2, py + 322, "Ver lista de presentes", 12.5, t['blue'], 550, "middle")}
+{text(px + pw / 2, py + 322, "Ver lista de presentes", 12.5, t['muted'], 550, "middle")}
 """
     body = f"""
 {backdrop(t, h, uid, [(760, 120, 200, "pink"), (160, 420, 190, "blue"), (520, 60, 140, "orange")])}
 {glass(t, uid, 24, 24, W - 48, h - 48, 26)}
 {traffic_lights(52, 52)}
 <rect x="300" y="40" width="300" height="24" rx="12" fill="{t['chip']}" stroke="{t['chip_rim']}"/>
-{text(450, 57, "github.com/…/site-casamento", 12.5, t['muted'], 500, "middle")}
+{text(450, 57, "https://nossodia.art.br", 12.5, t['muted'], 500, "middle")}
 <line x1="24" y1="78" x2="{W - 24}" y2="78" stroke="{t['chip_rim']}"/>
-{eyebrow(t, 64, 122, "Projeto em destaque")}
+{eyebrow(t, 64, 122, "Projeto em destaque · no ar")}
 {text(62, 164, "Nosso Dia", 38, t['text'], 700, ls=-1)}
 {text(64, 190, "Site de casamento real, em produção.", 16, t['muted'], 450)}
 {''.join(rows)}
@@ -309,8 +318,8 @@ def project_delas(theme):
     rows = []
     for i, f in enumerate(feats):
         y = 222 + i * 31
-        rows.append(f'<circle cx="{tx + 10}" cy="{y - 5}" r="9" fill="{t["pink"]}" opacity="0.16"/>'
-                    f'<path d="M{tx + 6} {y - 5} l3 3 l5 -6" fill="none" stroke="{t["pink"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+        rows.append(f'<circle cx="{tx + 10}" cy="{y - 5}" r="9" fill="{t["text"]}" opacity="0.08"/>'
+                    f'<path d="M{tx + 6} {y - 5} l3 3 l5 -6" fill="none" stroke="{t["text"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
         rows.append(text(tx + 28, y, f, 15, t["text"], 450))
     chips, cx = [], tx
     for c in ["HTML", "CSS", "JavaScript", "GitHub Pages"]:
@@ -350,7 +359,7 @@ def project_delas(theme):
 {glass(t, uid, 24, 24, W - 48, h - 48, 26)}
 {traffic_lights(52, 52)}
 <rect x="300" y="40" width="300" height="24" rx="12" fill="{t['chip']}" stroke="{t['chip_rim']}"/>
-{text(450, 57, "github.com/…/social-delas-prototipo", 12.5, t['muted'], 500, "middle")}
+{text(450, 57, "protótipo ao vivo · github.io", 12.5, t['muted'], 500, "middle")}
 <line x1="24" y1="78" x2="{W - 24}" y2="78" stroke="{t['chip_rim']}"/>
 {eyebrow(t, tx, 122, "Protótipo para cliente")}
 {text(tx - 2, 164, "Social Delas", 38, t['text'], 700, ls=-1)}
@@ -360,6 +369,43 @@ def project_delas(theme):
 {phone}
 """
     write("project-delas", theme, svg(t, h, body, uid, title))
+
+
+def quote(theme):
+    """Mini configurador de orçamento, como o de /orcamento no site."""
+    t, uid, h = THEMES[theme], "o", 420
+    title = ("Orçamento interativo: escolha o tipo de site e as funcionalidades e veja o preço e o prazo na hora. "
+             "Depois, agende uma conversa gratuita de 30 minutos.")
+    opts = [("Site institucional", "R$ 2.800", True), ("Agendamento online", "+ R$ 700", True),
+            ("Painel administrativo", "+ R$ 900", True), ("Loja virtual", "+ R$ 1.800", False)]
+    rows, y = [], 150
+    for label, price, on in opts:
+        fill = t["chip"] if not on else ("rgba(255,255,255,0.10)" if theme == "dark" else "rgba(255,255,255,0.95)")
+        stroke = t["chip_rim"] if not on else ("rgba(255,255,255,0.45)" if theme == "dark" else "rgba(0,0,0,0.35)")
+        rows.append(f'<rect x="420" y="{y}" width="414" height="44" rx="12" fill="{fill}" stroke="{stroke}"/>')
+        if on:
+            rows.append(f'<rect x="436" y="{y + 13}" width="18" height="18" rx="5" fill="{t["btn_bg"]}"/>'
+                        f'<path d="M440 {y + 22} l3.5 3.5 l6 -7" fill="none" stroke="{t["btn_fg"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+        else:
+            rows.append(f'<rect x="436.5" y="{y + 13.5}" width="17" height="17" rx="5" fill="none" stroke="{t["faint"]}"/>')
+        rows.append(text(466, y + 27, label, 15, t["text"] if on else t["muted"], 550))
+        rows.append(text(818, y + 27, price, 14, t["muted"], 500, "end", cls="mono"))
+        y += 54
+    body = f"""
+{backdrop(t, h, uid, [(800, 60, 200, "blue"), (120, 380, 170, "indigo")])}
+{glass(t, uid, 24, 24, W - 48, h - 48, 26)}
+{eyebrow(t, 60, 94, "Orçamento interativo")}
+{text(58, 140, "Monte seu site", 34, t['text'], 700, ls=-1)}
+<text x="58" y="180" font-size="29" font-style="italic" style="font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif" fill="url(#accent{uid})">e veja o preço na hora.</text>
+{text(60, 226, "Escolha o tipo de site e as funcionalidades.", 15.5, t['muted'])}
+{text(60, 249, "O valor e o prazo mudam enquanto você clica.", 15.5, t['muted'])}
+{text(60, 304, "ESTIMATIVA", 11.5, t['faint'], 650, ls=1.6, cls="mono")}
+{text(58, 344, "R$ 4.400 – 5.300", 34, t['text'], 700, ls=-1)}
+{text(60, 372, "18 dias úteis · conversa grátis de 30 min", 14, t['muted'], 450)}
+{text(420, 124, "hik-studio.vercel.app/orcamento", 12.5, t['faint'], 500, cls="mono")}
+{''.join(rows)}
+"""
+    write("quote", theme, svg(t, h, body, uid, title))
 
 
 def security(theme):
@@ -377,18 +423,18 @@ def security(theme):
     for kind, s in lines:
         if kind == "prompt":
             out.append(f'<text x="{tx + 24}" y="{y}" font-size="14" class="mono"><tspan fill="{t["green"]}">➜</tspan>'
-                       f'<tspan fill="{t["teal"]}" dx="8">~</tspan><tspan fill="{t["text"]}" dx="8">{escape(s)}</tspan></text>')
+                       f'<tspan fill="{t["faint"]}" dx="8">~</tspan><tspan fill="{t["text"]}" dx="8">{escape(s)}</tspan></text>')
         elif kind == "out":
             out.append(text(tx + 24, y, s, 14, t["muted"], cls="mono"))
         else:
-            out.append(f'<text x="{tx + 24}" y="{y}" font-size="14" class="mono"><tspan fill="{t["purple"]}">›</tspan>'
+            out.append(f'<text x="{tx + 24}" y="{y}" font-size="14" class="mono"><tspan fill="{t["faint"]}">›</tspan>'
                        f'<tspan fill="{t["text"]}" dx="8">{escape(s)}</tspan></text>')
         y += 22 if kind != "out" else 30
     out.append(f'<text x="{tx + 24}" y="{y + 4}" font-size="14" class="mono"><tspan fill="{t["green"]}">➜</tspan>'
-               f'<tspan fill="{t["teal"]}" dx="8">~</tspan></text>')
+               f'<tspan fill="{t["faint"]}" dx="8">~</tspan></text>')
     out.append(f'<rect class="blink" x="{tx + 62}" y="{y - 10}" width="8" height="17" rx="1" fill="{t["text"]}"/>')
     body = f"""
-{backdrop(t, h, uid, [(140, 330, 190, "green"), (760, 90, 200, "indigo"), (480, 400, 150, "teal")])}
+{backdrop(t, h, uid, [(140, 330, 190, "purple"), (760, 90, 200, "indigo"), (480, 400, 150, "teal")])}
 {glass(t, uid, 24, 24, W - 48, h - 48, 26)}
 {eyebrow(t, 60, 104, "Cibersegurança")}
 {text(58, 148, "Aprendo como as", 30, t['text'], 700, ls=-0.8)}
@@ -452,10 +498,9 @@ def stack(theme):
         x = dx + i * (size + gap)
         y = dock_y + 16
         r = size * 0.27
-        rim = 'stroke="rgba(255,255,255,0.18)"' if bg.lower() in ("#000000", "#111111", "#0b1120", "#20232a") else ""
-        icons.append(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{r}" fill="{bg}" {rim}/>'
-                     f'<rect x="{x}" y="{y}" width="{size}" height="{size / 2}" rx="{r}" fill="rgba(255,255,255,0.12)"/>'
-                     f'<g transform="translate({x + 12},{y + 12}) scale({26 / 24})"><path d="{icon_path(slug)}" fill="{fg}"/></g>')
+        icons.append(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{r}" fill="{t["dock"]}" stroke="rgba(255,255,255,0.16)"/>'
+                     f'<rect x="{x}" y="{y}" width="{size}" height="{size / 2}" rx="{r}" fill="rgba(255,255,255,0.08)"/>'
+                     f'<g transform="translate({x + 12},{y + 12}) scale({26 / 24})"><path d="{icon_path(slug)}" fill="#f5f5f7"/></g>')
         icons.append(text(x + size / 2, y + size + 26, name, 11.5, t["muted"], 550, "middle"))
     body = f"""
 {backdrop(t, h, uid, [(200, 200, 160, "blue"), (700, 220, 170, "pink"), (450, 40, 120, "purple")])}
@@ -470,8 +515,10 @@ def stack(theme):
 if __name__ == "__main__":
     for th in THEMES:
         hero(th)
-        button(th, "contato", "Peça seu site", True)
-        button(th, "projeto", "Ver o projeto", False)
+        button(th, "orcamento", "Montar orçamento", True)
+        button(th, "agendar", "Agendar conversa", False)
+        button(th, "site", "Ver o site", False)
+        quote(th)
         services(th)
         project(th)
         project_delas(th)

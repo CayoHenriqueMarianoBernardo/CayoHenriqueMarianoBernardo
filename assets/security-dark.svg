@@ -2,17 +2,17 @@
 <title>Cibersegurança: estudando como as coisas quebram para construir sites que não quebrem. Foco: fundamentos de redes, segurança web · OWASP Top 10, autenticação e sessões, análise de vulnerabilidades, Linux e terminal, desenvolvimento seguro</title>
 <defs>
   <linearGradient id="rimc" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="rgba(255,255,255,0.30)"/><stop offset="1" stop-color="rgba(255,255,255,0.04)"/>
+    <stop offset="0" stop-color="rgba(255,255,255,0.28)"/><stop offset="1" stop-color="rgba(255,255,255,0.04)"/>
   </linearGradient>
   <linearGradient id="sheenc" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="rgba(255,255,255,0.10)"/><stop offset="0.35" stop-color="rgba(255,255,255,0)"/>
+    <stop offset="0" stop-color="rgba(255,255,255,0.08)"/><stop offset="0.35" stop-color="rgba(255,255,255,0)"/>
   </linearGradient>
   <linearGradient id="accentc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#0A84FF"/><stop offset="0.55" stop-color="#BF5AF2"/><stop offset="1" stop-color="#FF375F"/>
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#8e8e93"/><stop offset="1" stop-color="#e5e5ea"/>
   </linearGradient>
   <filter id="blurc" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
   <filter id="shadowc" x="-20%" y="-20%" width="140%" height="160%">
-    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="rgba(0,0,0,0.45)"/>
+    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="rgba(0,0,0,0.6)"/>
   </filter>
   <clipPath id="framec"><rect width="900" height="420" rx="28"/></clipPath>
 </defs>
@@ -33,14 +33,14 @@
   </style>
 <g clip-path="url(#framec)">
 
-<rect width="900" height="420" fill="#0a0a0f"/>
-<g filter="url(#blurc)" opacity="0.55">
-<circle class="drift1" cx="140" cy="330" r="190" fill="#30D158"/>
-<circle class="drift2" cx="760" cy="90" r="200" fill="#5E5CE6"/>
-<circle class="drift3" cx="480" cy="400" r="150" fill="#64D2FF"/>
+<rect width="900" height="420" fill="#000000"/>
+<g filter="url(#blurc)" opacity="0.16">
+<circle class="drift1" cx="140" cy="330" r="190" fill="#d2d2d7"/>
+<circle class="drift2" cx="760" cy="90" r="200" fill="#8e8e93"/>
+<circle class="drift3" cx="480" cy="400" r="150" fill="#e5e5ea"/>
 </g>
-<rect x="24" y="24" width="852" height="372" rx="26" fill="rgba(255,255,255,0.055)" filter="url(#shadowc)"/><rect x="24" y="24" width="852" height="372" rx="26" fill="url(#sheenc)"/><rect x="24.5" y="24.5" width="851" height="371" rx="25.5" fill="none" stroke="url(#rimc)" stroke-width="1"/>
-<text x="60" y="104" font-size="12.5" font-weight="650" fill="rgba(255,255,255,0.78)" text-anchor="start" letter-spacing="1.6">CIBERSEGURANÇA</text>
+<rect x="24" y="24" width="852" height="372" rx="26" fill="rgba(255,255,255,0.045)" filter="url(#shadowc)"/><rect x="24" y="24" width="852" height="372" rx="26" fill="url(#sheenc)"/><rect x="24.5" y="24.5" width="851" height="371" rx="25.5" fill="none" stroke="url(#rimc)" stroke-width="1"/>
+<text x="60" y="104" font-size="12.5" font-weight="650" fill="#a1a1a6" text-anchor="start" letter-spacing="1.6">CIBERSEGURANÇA</text>
 <text x="58" y="148" font-size="30" font-weight="700" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.8">Aprendo como as</text>
 <text x="58" y="186" font-size="30" font-weight="700" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.8">coisas quebram</text>
 <text x="58" y="224" font-size="30" font-weight="700" fill="url(#accentc)" letter-spacing="-0.8">para construir melhor.</text>
@@ -48,12 +48,12 @@
 <text x="60" y="293" font-size="15.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">aprendo sobre segurança: senhas</text>
 <text x="60" y="316" font-size="15.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">protegidas, dados validados e</text>
 <text x="60" y="339" font-size="15.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">nenhum segredo exposto.</text>
-<g filter="url(#shadowc)"><rect x="404" y="60" width="456" height="300" rx="16" fill="rgba(10,10,14,0.55)"/></g>
+<g filter="url(#shadowc)"><rect x="404" y="60" width="456" height="300" rx="16" fill="rgba(12,12,14,0.7)"/></g>
 <rect x="404.5" y="60.5" width="455" height="299" rx="15.5" fill="none" stroke="url(#rimc)"/>
-<circle cx="426" cy="82" r="6" fill="#FF5F57"/><circle cx="446" cy="82" r="6" fill="#FEBC2E"/><circle cx="466" cy="82" r="6" fill="#28C840"/>
+<circle cx="426" cy="82" r="6" fill="rgba(128,128,128,0.45)"/><circle cx="446" cy="82" r="6" fill="rgba(128,128,128,0.45)"/><circle cx="466" cy="82" r="6" fill="rgba(128,128,128,0.45)"/>
 <text x="632.0" y="87" font-size="12.5" font-weight="550" fill="#a1a1a6" text-anchor="middle" letter-spacing="0">zsh — estudos</text>
-<line x1="404" y1="104" x2="860" y2="104" stroke="rgba(255,255,255,0.14)"/>
-<text x="428" y="136" font-size="14" class="mono"><tspan fill="#30D158">➜</tspan><tspan fill="#64D2FF" dx="8">~</tspan><tspan fill="#f5f5f7" dx="8">whoami</tspan></text><text x="428" y="158" font-size="14" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0" class="mono">cayo · dev web e estudante de cibersegurança</text><text x="428" y="188" font-size="14" class="mono"><tspan fill="#30D158">➜</tspan><tspan fill="#64D2FF" dx="8">~</tspan><tspan fill="#f5f5f7" dx="8">cat estudos.txt</tspan></text><text x="428" y="210" font-size="14" class="mono"><tspan fill="#BF5AF2">›</tspan><tspan fill="#f5f5f7" dx="8">fundamentos de redes</tspan></text><text x="428" y="232" font-size="14" class="mono"><tspan fill="#BF5AF2">›</tspan><tspan fill="#f5f5f7" dx="8">segurança web · OWASP Top 10</tspan></text><text x="428" y="254" font-size="14" class="mono"><tspan fill="#BF5AF2">›</tspan><tspan fill="#f5f5f7" dx="8">autenticação e sessões</tspan></text><text x="428" y="276" font-size="14" class="mono"><tspan fill="#BF5AF2">›</tspan><tspan fill="#f5f5f7" dx="8">análise de vulnerabilidades</tspan></text><text x="428" y="298" font-size="14" class="mono"><tspan fill="#BF5AF2">›</tspan><tspan fill="#f5f5f7" dx="8">Linux e terminal</tspan></text><text x="428" y="320" font-size="14" class="mono"><tspan fill="#BF5AF2">›</tspan><tspan fill="#f5f5f7" dx="8">desenvolvimento seguro</tspan></text><text x="428" y="346" font-size="14" class="mono"><tspan fill="#30D158">➜</tspan><tspan fill="#64D2FF" dx="8">~</tspan></text><rect class="blink" x="466" y="332" width="8" height="17" rx="1" fill="#f5f5f7"/>
+<line x1="404" y1="104" x2="860" y2="104" stroke="rgba(255,255,255,0.13)"/>
+<text x="428" y="136" font-size="14" class="mono"><tspan fill="#30D158">➜</tspan><tspan fill="#6e6e73" dx="8">~</tspan><tspan fill="#f5f5f7" dx="8">whoami</tspan></text><text x="428" y="158" font-size="14" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0" class="mono">cayo · dev web e estudante de cibersegurança</text><text x="428" y="188" font-size="14" class="mono"><tspan fill="#30D158">➜</tspan><tspan fill="#6e6e73" dx="8">~</tspan><tspan fill="#f5f5f7" dx="8">cat estudos.txt</tspan></text><text x="428" y="210" font-size="14" class="mono"><tspan fill="#6e6e73">›</tspan><tspan fill="#f5f5f7" dx="8">fundamentos de redes</tspan></text><text x="428" y="232" font-size="14" class="mono"><tspan fill="#6e6e73">›</tspan><tspan fill="#f5f5f7" dx="8">segurança web · OWASP Top 10</tspan></text><text x="428" y="254" font-size="14" class="mono"><tspan fill="#6e6e73">›</tspan><tspan fill="#f5f5f7" dx="8">autenticação e sessões</tspan></text><text x="428" y="276" font-size="14" class="mono"><tspan fill="#6e6e73">›</tspan><tspan fill="#f5f5f7" dx="8">análise de vulnerabilidades</tspan></text><text x="428" y="298" font-size="14" class="mono"><tspan fill="#6e6e73">›</tspan><tspan fill="#f5f5f7" dx="8">Linux e terminal</tspan></text><text x="428" y="320" font-size="14" class="mono"><tspan fill="#6e6e73">›</tspan><tspan fill="#f5f5f7" dx="8">desenvolvimento seguro</tspan></text><text x="428" y="346" font-size="14" class="mono"><tspan fill="#30D158">➜</tspan><tspan fill="#6e6e73" dx="8">~</tspan></text><rect class="blink" x="466" y="332" width="8" height="17" rx="1" fill="#f5f5f7"/>
 
 </g>
 </svg>

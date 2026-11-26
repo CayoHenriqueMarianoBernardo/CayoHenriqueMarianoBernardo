@@ -2,17 +2,17 @@
 <title>Projeto em destaque: Nosso Dia, site de casamento real em produção. Convites individuais com envelope digital; Confirmação de presença por convite; Lista de presentes com reserva em tempo real; Painel para os noivos editarem tudo; Mensagens prontas para o WhatsApp; Senhas com hash, sessões seguras e limite de tentativas</title>
 <defs>
   <linearGradient id="rimp" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="rgba(255,255,255,0.95)"/><stop offset="1" stop-color="rgba(0,0,0,0.06)"/>
+    <stop offset="0" stop-color="rgba(255,255,255,0.95)"/><stop offset="1" stop-color="rgba(0,0,0,0.07)"/>
   </linearGradient>
   <linearGradient id="sheenp" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="rgba(255,255,255,0.65)"/><stop offset="0.35" stop-color="rgba(255,255,255,0)"/>
   </linearGradient>
   <linearGradient id="accentp" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#007AFF"/><stop offset="0.55" stop-color="#AF52DE"/><stop offset="1" stop-color="#FF2D55"/>
+    <stop offset="0" stop-color="#1d1d1f"/><stop offset="0.55" stop-color="#8e8e93"/><stop offset="1" stop-color="#3a3a3c"/>
   </linearGradient>
   <filter id="blurp" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
   <filter id="shadowp" x="-20%" y="-20%" width="140%" height="160%">
-    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="rgba(30,30,60,0.10)"/>
+    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="rgba(0,0,0,0.10)"/>
   </filter>
   <clipPath id="framep"><rect width="900" height="500" rx="28"/></clipPath>
 </defs>
@@ -34,21 +34,21 @@
 <g clip-path="url(#framep)">
 
 <rect width="900" height="500" fill="#f5f5f7"/>
-<g filter="url(#blurp)" opacity="0.38">
-<circle class="drift1" cx="760" cy="120" r="200" fill="#FF2D55"/>
-<circle class="drift2" cx="160" cy="420" r="190" fill="#007AFF"/>
-<circle class="drift3" cx="520" cy="60" r="140" fill="#FF9500"/>
+<g filter="url(#blurp)" opacity="0.55">
+<circle class="drift1" cx="760" cy="120" r="200" fill="#d1d1d6"/>
+<circle class="drift2" cx="160" cy="420" r="190" fill="#d2d2d7"/>
+<circle class="drift3" cx="520" cy="60" r="140" fill="#dcdce0"/>
 </g>
-<rect x="24" y="24" width="852" height="452" rx="26" fill="rgba(255,255,255,0.55)" filter="url(#shadowp)"/><rect x="24" y="24" width="852" height="452" rx="26" fill="url(#sheenp)"/><rect x="24.5" y="24.5" width="851" height="451" rx="25.5" fill="none" stroke="url(#rimp)" stroke-width="1"/>
-<circle cx="52" cy="52" r="6" fill="#FF5F57"/><circle cx="72" cy="52" r="6" fill="#FEBC2E"/><circle cx="92" cy="52" r="6" fill="#28C840"/>
-<rect x="300" y="40" width="300" height="24" rx="12" fill="rgba(255,255,255,0.75)" stroke="rgba(0,0,0,0.07)"/>
-<text x="450" y="57" font-size="12.5" font-weight="500" fill="#6e6e73" text-anchor="middle" letter-spacing="0">github.com/…/site-casamento</text>
-<line x1="24" y1="78" x2="876" y2="78" stroke="rgba(0,0,0,0.07)"/>
-<text x="64" y="122" font-size="12.5" font-weight="650" fill="#007AFF" text-anchor="start" letter-spacing="1.6">PROJETO EM DESTAQUE</text>
+<rect x="24" y="24" width="852" height="452" rx="26" fill="rgba(255,255,255,0.6)" filter="url(#shadowp)"/><rect x="24" y="24" width="852" height="452" rx="26" fill="url(#sheenp)"/><rect x="24.5" y="24.5" width="851" height="451" rx="25.5" fill="none" stroke="url(#rimp)" stroke-width="1"/>
+<circle cx="52" cy="52" r="6" fill="rgba(128,128,128,0.45)"/><circle cx="72" cy="52" r="6" fill="rgba(128,128,128,0.45)"/><circle cx="92" cy="52" r="6" fill="rgba(128,128,128,0.45)"/>
+<rect x="300" y="40" width="300" height="24" rx="12" fill="rgba(255,255,255,0.8)" stroke="rgba(0,0,0,0.08)"/>
+<text x="450" y="57" font-size="12.5" font-weight="500" fill="#6e6e73" text-anchor="middle" letter-spacing="0">https://nossodia.art.br</text>
+<line x1="24" y1="78" x2="876" y2="78" stroke="rgba(0,0,0,0.08)"/>
+<text x="64" y="122" font-size="12.5" font-weight="650" fill="#6e6e73" text-anchor="start" letter-spacing="1.6">PROJETO EM DESTAQUE · NO AR</text>
 <text x="62" y="164" font-size="38" font-weight="700" fill="#1d1d1f" text-anchor="start" letter-spacing="-1">Nosso Dia</text>
 <text x="64" y="190" font-size="16" font-weight="450" fill="#6e6e73" text-anchor="start" letter-spacing="0">Site de casamento real, em produção.</text>
-<circle cx="74" cy="217" r="9" fill="#28A745" opacity="0.16"/><path d="M70 217 l3 3 l5 -6" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="222" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Convites individuais com envelope digital</text><circle cx="74" cy="248" r="9" fill="#28A745" opacity="0.16"/><path d="M70 248 l3 3 l5 -6" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="253" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Confirmação de presença por convite</text><circle cx="74" cy="279" r="9" fill="#28A745" opacity="0.16"/><path d="M70 279 l3 3 l5 -6" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="284" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Lista de presentes com reserva em tempo real</text><circle cx="74" cy="310" r="9" fill="#28A745" opacity="0.16"/><path d="M70 310 l3 3 l5 -6" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="315" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Painel para os noivos editarem tudo</text><circle cx="74" cy="341" r="9" fill="#28A745" opacity="0.16"/><path d="M70 341 l3 3 l5 -6" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="346" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Mensagens prontas para o WhatsApp</text><circle cx="74" cy="372" r="9" fill="#28A745" opacity="0.16"/><path d="M70 372 l3 3 l5 -6" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="377" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Senhas com hash, sessões seguras e limite de tentativas</text>
-<rect x="64" y="418" width="71.19999999999999" height="28" rx="14" fill="rgba(255,255,255,0.75)" stroke="rgba(0,0,0,0.07)"/><text x="99.6" y="437" font-size="13" font-weight="550" fill="#6e6e73" text-anchor="middle" letter-spacing="0">Next.js</text><rect x="143.2" y="418" width="94.0" height="28" rx="14" fill="rgba(255,255,255,0.75)" stroke="rgba(0,0,0,0.07)"/><text x="190.2" y="437" font-size="13" font-weight="550" fill="#6e6e73" text-anchor="middle" letter-spacing="0">TypeScript</text><rect x="245.2" y="418" width="94.0" height="28" rx="14" fill="rgba(255,255,255,0.75)" stroke="rgba(0,0,0,0.07)"/><text x="292.2" y="437" font-size="13" font-weight="550" fill="#6e6e73" text-anchor="middle" letter-spacing="0">PostgreSQL</text><rect x="347.2" y="418" width="63.599999999999994" height="28" rx="14" fill="rgba(255,255,255,0.75)" stroke="rgba(0,0,0,0.07)"/><text x="379.0" y="437" font-size="13" font-weight="550" fill="#6e6e73" text-anchor="middle" letter-spacing="0">Prisma</text><rect x="418.79999999999995" y="418" width="94.0" height="28" rx="14" fill="rgba(255,255,255,0.75)" stroke="rgba(0,0,0,0.07)"/><text x="465.79999999999995" y="437" font-size="13" font-weight="550" fill="#6e6e73" text-anchor="middle" letter-spacing="0">Playwright</text>
+<circle cx="74" cy="217" r="9" fill="#1d1d1f" opacity="0.08"/><path d="M70 217 l3 3 l5 -6" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="222" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Convites individuais com envelope digital</text><circle cx="74" cy="248" r="9" fill="#1d1d1f" opacity="0.08"/><path d="M70 248 l3 3 l5 -6" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="253" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Confirmação de presença por convite</text><circle cx="74" cy="279" r="9" fill="#1d1d1f" opacity="0.08"/><path d="M70 279 l3 3 l5 -6" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="284" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Lista de presentes com reserva em tempo real</text><circle cx="74" cy="310" r="9" fill="#1d1d1f" opacity="0.08"/><path d="M70 310 l3 3 l5 -6" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="315" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Painel para os noivos editarem tudo</text><circle cx="74" cy="341" r="9" fill="#1d1d1f" opacity="0.08"/><path d="M70 341 l3 3 l5 -6" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="346" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Mensagens prontas para o WhatsApp</text><circle cx="74" cy="372" r="9" fill="#1d1d1f" opacity="0.08"/><path d="M70 372 l3 3 l5 -6" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="377" font-size="15" font-weight="450" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Senhas com hash, sessões seguras e limite de tentativas</text>
+<rect x="64" y="418" width="71.19999999999999" height="28" rx="14" fill="rgba(255,255,255,0.8)" stroke="rgba(0,0,0,0.08)"/><text x="99.6" y="437" font-size="13" font-weight="550" fill="#3a3a3c" text-anchor="middle" letter-spacing="0">Next.js</text><rect x="143.2" y="418" width="94.0" height="28" rx="14" fill="rgba(255,255,255,0.8)" stroke="rgba(0,0,0,0.08)"/><text x="190.2" y="437" font-size="13" font-weight="550" fill="#3a3a3c" text-anchor="middle" letter-spacing="0">TypeScript</text><rect x="245.2" y="418" width="94.0" height="28" rx="14" fill="rgba(255,255,255,0.8)" stroke="rgba(0,0,0,0.08)"/><text x="292.2" y="437" font-size="13" font-weight="550" fill="#3a3a3c" text-anchor="middle" letter-spacing="0">PostgreSQL</text><rect x="347.2" y="418" width="63.599999999999994" height="28" rx="14" fill="rgba(255,255,255,0.8)" stroke="rgba(0,0,0,0.08)"/><text x="379.0" y="437" font-size="13" font-weight="550" fill="#3a3a3c" text-anchor="middle" letter-spacing="0">Prisma</text><rect x="418.79999999999995" y="418" width="94.0" height="28" rx="14" fill="rgba(255,255,255,0.8)" stroke="rgba(0,0,0,0.08)"/><text x="465.79999999999995" y="437" font-size="13" font-weight="550" fill="#3a3a3c" text-anchor="middle" letter-spacing="0">Playwright</text>
 
 <g filter="url(#shadowp)">
   <rect x="640" y="98" width="196" height="360" rx="34" fill="#ffffff" stroke="url(#rimp)" stroke-width="1.5"/>
@@ -62,9 +62,9 @@
 <text x="738.0" y="229" font-size="13" font-weight="700" fill="#f3ebe0" text-anchor="middle" font-family="Georgia, serif">C</text>
 <text x="738.0" y="308" font-size="15" font-weight="650" fill="#1d1d1f" text-anchor="middle" letter-spacing="0">Você está convidado</text>
 <text x="738.0" y="330" font-size="12.5" font-weight="400" fill="#6e6e73" text-anchor="middle" letter-spacing="0">para celebrar o nosso dia</text>
-<rect x="670" y="354" width="136" height="38" rx="19" fill="#007AFF"/>
+<rect x="670" y="354" width="136" height="38" rx="19" fill="#293e31"/>
 <text x="738.0" y="378" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0">Confirmar presença</text>
-<text x="738.0" y="420" font-size="12.5" font-weight="550" fill="#007AFF" text-anchor="middle" letter-spacing="0">Ver lista de presentes</text>
+<text x="738.0" y="420" font-size="12.5" font-weight="550" fill="#6e6e73" text-anchor="middle" letter-spacing="0">Ver lista de presentes</text>
 
 
 </g>
