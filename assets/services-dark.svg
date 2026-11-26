@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="O que eu faço: Sites institucionais, Presença profissional para o seu negócio.; Landing pages, Páginas que apresentam e convertem visitantes.; Sites para eventos, Convites, presença e lista de presentes.; Painel administrativo, Você edita o conteúdo sem mexer em código.; Segurança de verdade, Login protegido e dados validados, nada exposto.; Feito para o celular, Rápido e bonito em qualquer tela.">
+<title>O que eu faço: Sites institucionais, Presença profissional para o seu negócio.; Landing pages, Páginas que apresentam e convertem visitantes.; Sites para eventos, Convites, presença e lista de presentes.; Painel administrativo, Você edita o conteúdo sem mexer em código.; Segurança de verdade, Login protegido e dados validados, nada exposto.; Feito para o celular, Rápido e bonito em qualquer tela.</title>
+<defs>
+  <linearGradient id="rims" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="rgba(255,255,255,0.30)"/><stop offset="1" stop-color="rgba(255,255,255,0.04)"/>
+  </linearGradient>
+  <linearGradient id="sheens" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="rgba(255,255,255,0.10)"/><stop offset="0.35" stop-color="rgba(255,255,255,0)"/>
+  </linearGradient>
+  <linearGradient id="accents" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0A84FF"/><stop offset="0.55" stop-color="#BF5AF2"/><stop offset="1" stop-color="#FF375F"/>
+  </linearGradient>
+  <filter id="blurs" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="shadows" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="rgba(0,0,0,0.45)"/>
+  </filter>
+  <clipPath id="frames"><rect width="900" height="560" rx="28"/></clipPath>
+</defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, 'Cascadia Code', Consolas, monospace; }
+    .drift1 { animation: d1 22s ease-in-out infinite alternate; }
+    .drift2 { animation: d2 26s ease-in-out infinite alternate; }
+    .drift3 { animation: d3 30s ease-in-out infinite alternate; }
+    @keyframes d1 { to { transform: translate(60px, 30px); } }
+    @keyframes d2 { to { transform: translate(-70px, -25px); } }
+    @keyframes d3 { to { transform: translate(40px, -40px); } }
+    .pulse { animation: pulse 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(2.6); opacity: 0; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+<g clip-path="url(#frames)">
+
+<rect width="900" height="560" fill="#0a0a0f"/>
+<g filter="url(#blurs)" opacity="0.55">
+<circle class="drift1" cx="120" cy="120" r="170" fill="#64D2FF"/>
+<circle class="drift2" cx="820" cy="140" r="180" fill="#BF5AF2"/>
+<circle class="drift3" cx="450" cy="520" r="210" fill="#0A84FF"/>
+</g>
+<rect x="24" y="24" width="852" height="512" rx="26" fill="rgba(255,255,255,0.055)" filter="url(#shadows)"/><rect x="24" y="24" width="852" height="512" rx="26" fill="url(#sheens)"/><rect x="24.5" y="24.5" width="851" height="511" rx="25.5" fill="none" stroke="url(#rims)" stroke-width="1"/>
+<text x="54" y="78" font-size="12.5" font-weight="650" fill="rgba(255,255,255,0.78)" text-anchor="start" letter-spacing="1.6">SERVIÇOS</text>
+<text x="52" y="120" font-size="36" font-weight="700" fill="#f5f5f7" text-anchor="start" letter-spacing="-1">O que eu faço</text>
+<text x="846" y="120" font-size="17" font-weight="500" fill="#a1a1a6" text-anchor="end" letter-spacing="0">Do layout ao deploy.</text>
+<rect x="54" y="150" width="260" height="178" rx="20" fill="rgba(255,255,255,0.08)"/><rect x="54" y="150" width="260" height="178" rx="20" fill="url(#sheens)"/><rect x="54.5" y="150.5" width="259" height="177" rx="19.5" fill="none" stroke="url(#rims)" stroke-width="1"/><defs><linearGradient id="sqs0" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0A84FF"/><stop offset="1" stop-color="#64D2FF"/></linearGradient></defs>
+<rect x="78" y="174" width="44" height="44" rx="11.88" fill="url(#sqs0)"/>
+<rect x="78" y="174" width="44" height="22.0" rx="11.88" fill="rgba(255,255,255,0.16)"/>
+<g transform="translate(78,174)"><g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="10"/><ellipse cx="14" cy="14" rx="4.5" ry="10"/><path d="M4 14h20M5.5 9h17M5.5 19h17"/></g></g><text x="78" y="254" font-size="18.5" font-weight="650" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.3">Sites institucionais</text><text x="78" y="281" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">Presença profissional</text><text x="78" y="302" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">para o seu negócio.</text><rect x="330" y="150" width="260" height="178" rx="20" fill="rgba(255,255,255,0.08)"/><rect x="330" y="150" width="260" height="178" rx="20" fill="url(#sheens)"/><rect x="330.5" y="150.5" width="259" height="177" rx="19.5" fill="none" stroke="url(#rims)" stroke-width="1"/><defs><linearGradient id="sqs1" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FF9F0A"/><stop offset="1" stop-color="#FF375F"/></linearGradient></defs>
+<rect x="354" y="174" width="44" height="44" rx="11.88" fill="url(#sqs1)"/>
+<rect x="354" y="174" width="44" height="22.0" rx="11.88" fill="rgba(255,255,255,0.16)"/>
+<g transform="translate(354,174)"><g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3 6 16h7l-1 9 10-13h-7z"/></g></g><text x="354" y="254" font-size="18.5" font-weight="650" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.3">Landing pages</text><text x="354" y="281" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">Páginas que apresentam</text><text x="354" y="302" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">e convertem visitantes.</text><rect x="606" y="150" width="260" height="178" rx="20" fill="rgba(255,255,255,0.08)"/><rect x="606" y="150" width="260" height="178" rx="20" fill="url(#sheens)"/><rect x="606.5" y="150.5" width="259" height="177" rx="19.5" fill="none" stroke="url(#rims)" stroke-width="1"/><defs><linearGradient id="sqs2" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FF375F"/><stop offset="1" stop-color="#BF5AF2"/></linearGradient></defs>
+<rect x="630" y="174" width="44" height="44" rx="11.88" fill="url(#sqs2)"/>
+<rect x="630" y="174" width="44" height="22.0" rx="11.88" fill="rgba(255,255,255,0.16)"/>
+<g transform="translate(630,174)"><g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 23s-9-5.4-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.6-9 12-9 12z"/></g></g><text x="630" y="254" font-size="18.5" font-weight="650" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.3">Sites para eventos</text><text x="630" y="281" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">Convites, presença e</text><text x="630" y="302" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">lista de presentes.</text><rect x="54" y="344" width="260" height="178" rx="20" fill="rgba(255,255,255,0.08)"/><rect x="54" y="344" width="260" height="178" rx="20" fill="url(#sheens)"/><rect x="54.5" y="344.5" width="259" height="177" rx="19.5" fill="none" stroke="url(#rims)" stroke-width="1"/><defs><linearGradient id="sqs3" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#BF5AF2"/><stop offset="1" stop-color="#5E5CE6"/></linearGradient></defs>
+<rect x="78" y="368" width="44" height="44" rx="11.88" fill="url(#sqs3)"/>
+<rect x="78" y="368" width="44" height="22.0" rx="11.88" fill="rgba(255,255,255,0.16)"/>
+<g transform="translate(78,368)"><g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h18M5 14h18M5 20h18"/><circle cx="10" cy="8" r="2.4" fill="#fff"/><circle cx="18" cy="14" r="2.4" fill="#fff"/><circle cx="12" cy="20" r="2.4" fill="#fff"/></g></g><text x="78" y="448" font-size="18.5" font-weight="650" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.3">Painel administrativo</text><text x="78" y="475" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">Você edita o conteúdo</text><text x="78" y="496" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">sem mexer em código.</text><rect x="330" y="344" width="260" height="178" rx="20" fill="rgba(255,255,255,0.08)"/><rect x="330" y="344" width="260" height="178" rx="20" fill="url(#sheens)"/><rect x="330.5" y="344.5" width="259" height="177" rx="19.5" fill="none" stroke="url(#rims)" stroke-width="1"/><defs><linearGradient id="sqs4" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#30D158"/><stop offset="1" stop-color="#64D2FF"/></linearGradient></defs>
+<rect x="354" y="368" width="44" height="44" rx="11.88" fill="url(#sqs4)"/>
+<rect x="354" y="368" width="44" height="22.0" rx="11.88" fill="rgba(255,255,255,0.16)"/>
+<g transform="translate(354,368)"><g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="16" height="12" rx="3"/><path d="M9.5 12V9a4.5 4.5 0 0 1 9 0v3"/><path d="M14 16.5v3"/></g></g><text x="354" y="448" font-size="18.5" font-weight="650" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.3">Segurança de verdade</text><text x="354" y="475" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">Login protegido e dados</text><text x="354" y="496" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">validados, nada exposto.</text><rect x="606" y="344" width="260" height="178" rx="20" fill="rgba(255,255,255,0.08)"/><rect x="606" y="344" width="260" height="178" rx="20" fill="url(#sheens)"/><rect x="606.5" y="344.5" width="259" height="177" rx="19.5" fill="none" stroke="url(#rims)" stroke-width="1"/><defs><linearGradient id="sqs5" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#64D2FF"/><stop offset="1" stop-color="#0A84FF"/></linearGradient></defs>
+<rect x="630" y="368" width="44" height="44" rx="11.88" fill="url(#sqs5)"/>
+<rect x="630" y="368" width="44" height="22.0" rx="11.88" fill="rgba(255,255,255,0.16)"/>
+<g transform="translate(630,368)"><g transform="translate(8,8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="3.5" width="11" height="21" rx="3"/><path d="M12.5 20.5h3"/></g></g><text x="630" y="448" font-size="18.5" font-weight="650" fill="#f5f5f7" text-anchor="start" letter-spacing="-0.3">Feito para o celular</text><text x="630" y="475" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">Rápido e bonito em</text><text x="630" y="496" font-size="14.5" font-weight="400" fill="#a1a1a6" text-anchor="start" letter-spacing="0">qualquer tela.</text>
+
+</g>
+</svg>

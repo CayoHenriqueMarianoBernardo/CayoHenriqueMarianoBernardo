@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Como eu trabalho: uso IA todos os dias e não escondo isso. Mas não fico no copiar e colar. Quando algo quebra, quero entender o motivo. Quando a IA erra, quero descobrir onde ela errou.">
+<title>Como eu trabalho: uso IA todos os dias e não escondo isso. Mas não fico no copiar e colar. Quando algo quebra, quero entender o motivo. Quando a IA erra, quero descobrir onde ela errou.</title>
+<defs>
+  <linearGradient id="rima" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="rgba(255,255,255,0.95)"/><stop offset="1" stop-color="rgba(0,0,0,0.06)"/>
+  </linearGradient>
+  <linearGradient id="sheena" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="rgba(255,255,255,0.65)"/><stop offset="0.35" stop-color="rgba(255,255,255,0)"/>
+  </linearGradient>
+  <linearGradient id="accenta" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#007AFF"/><stop offset="0.55" stop-color="#AF52DE"/><stop offset="1" stop-color="#FF2D55"/>
+  </linearGradient>
+  <filter id="blura" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="shadowa" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="rgba(30,30,60,0.10)"/>
+  </filter>
+  <clipPath id="framea"><rect width="900" height="300" rx="28"/></clipPath>
+</defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', ui-monospace, Menlo, 'Cascadia Code', Consolas, monospace; }
+    .drift1 { animation: d1 22s ease-in-out infinite alternate; }
+    .drift2 { animation: d2 26s ease-in-out infinite alternate; }
+    .drift3 { animation: d3 30s ease-in-out infinite alternate; }
+    @keyframes d1 { to { transform: translate(60px, 30px); } }
+    @keyframes d2 { to { transform: translate(-70px, -25px); } }
+    @keyframes d3 { to { transform: translate(40px, -40px); } }
+    .pulse { animation: pulse 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(2.6); opacity: 0; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+<g clip-path="url(#framea)">
+
+<rect width="900" height="300" fill="#f5f5f7"/>
+<g filter="url(#blura)" opacity="0.38">
+<circle class="drift1" cx="110" cy="80" r="160" fill="#FF9500"/>
+<circle class="drift2" cx="800" cy="250" r="190" fill="#007AFF"/>
+<circle class="drift3" cx="460" cy="20" r="120" fill="#FF2D55"/>
+</g>
+<rect x="24" y="24" width="852" height="252" rx="26" fill="rgba(255,255,255,0.55)" filter="url(#shadowa)"/><rect x="24" y="24" width="852" height="252" rx="26" fill="url(#sheena)"/><rect x="24.5" y="24.5" width="851" height="251" rx="25.5" fill="none" stroke="url(#rima)" stroke-width="1"/>
+<text x="60" y="84" font-size="12.5" font-weight="650" fill="#007AFF" text-anchor="start" letter-spacing="1.6">COMO EU TRABALHO</text>
+<text x="58" y="134" font-size="32" font-weight="700" fill="url(#accenta)" letter-spacing="-0.8">Uso IA todos os dias, e não escondo isso.</text>
+<text x="60" y="180" font-size="17" font-weight="500" fill="#1d1d1f" text-anchor="start" letter-spacing="0">Mas não fico no copiar e colar até funcionar.</text>
+<text x="60" y="210" font-size="17" font-weight="400" fill="#6e6e73" text-anchor="start" letter-spacing="0">Quando algo quebra, quero entender o motivo. Quando a IA erra,</text>
+<text x="60" y="236" font-size="17" font-weight="400" fill="#6e6e73" text-anchor="start" letter-spacing="0">quero descobrir onde ela errou. Ela encurta o caminho; o aprendizado é meu.</text>
+
+</g>
+</svg>
