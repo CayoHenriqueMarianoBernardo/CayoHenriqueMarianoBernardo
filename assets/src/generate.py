@@ -294,6 +294,74 @@ def project(theme):
     write("project", theme, svg(t, h, body, uid, title))
 
 
+def project_delas(theme):
+    """Segundo projeto: protótipo de venda de ingressos (layout espelhado: celular à esquerda)."""
+    t, uid, h = THEMES[theme], "q", 500
+    feats = ["Lotes de ingressos com virada automática",
+             "Cupom de desconto e pagamento via PIX",
+             "Área da cliente com login e ingressos",
+             "Ingresso com QR Code para a entrada",
+             "Painel com vendas, pedidos e check-in",
+             "Identidade visual da marca do cliente"]
+    title = ("Projeto: Social Delas, protótipo de site de venda de ingressos feito para um cliente real. "
+             + "; ".join(feats))
+    tx = 330  # coluna do texto
+    rows = []
+    for i, f in enumerate(feats):
+        y = 222 + i * 31
+        rows.append(f'<circle cx="{tx + 10}" cy="{y - 5}" r="9" fill="{t["pink"]}" opacity="0.16"/>'
+                    f'<path d="M{tx + 6} {y - 5} l3 3 l5 -6" fill="none" stroke="{t["pink"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+        rows.append(text(tx + 28, y, f, 15, t["text"], 450))
+    chips, cx = [], tx
+    for c in ["HTML", "CSS", "JavaScript", "GitHub Pages"]:
+        w = 18 + len(c) * 7.6
+        chips.append(f'<rect x="{cx}" y="418" width="{w}" height="28" rx="14" fill="{t["chip"]}" stroke="{t["chip_rim"]}"/>')
+        chips.append(text(cx + w / 2, 437, c, 13, t["chip_text"], 550, "middle"))
+        cx += w + 8
+    # celular com o ingresso
+    px, py, pw, ph = 70, 98, 196, 360
+    qr = []
+    cells = ["1110111", "1010101", "1110111", "0001000", "1101011", "0110110", "1011101"]
+    for r, row in enumerate(cells):
+        for c, v in enumerate(row):
+            if v == "1":
+                qr.append(f'<rect x="{px + 70 + c * 8}" y="{py + 214 + r * 8}" width="7" height="7" rx="1.5" fill="#2A0F1E"/>')
+    phone = f"""
+<g filter="url(#shadow{uid})">
+  <rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="34" fill="{t['screen']}" stroke="url(#rim{uid})" stroke-width="1.5"/>
+</g>
+<rect x="{px + 70}" y="{py + 12}" width="56" height="16" rx="8" fill="{'#000' if theme == 'dark' else '#1d1d1f'}"/>
+<defs><linearGradient id="tk{uid}" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#E8177D"/><stop offset="1" stop-color="#FF8757"/></linearGradient></defs>
+<rect x="{px + 18}" y="{py + 48}" width="{pw - 36}" height="296" rx="16" fill="url(#tk{uid})"/>
+<text x="{px + pw / 2}" y="{py + 84}" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" letter-spacing="-0.4">Social Delas</text>
+<text x="{px + pw / 2}" y="{py + 104}" font-size="11.5" font-weight="600" fill="#FFF2F7" text-anchor="middle" letter-spacing="1.4">2ª EDIÇÃO</text>
+<rect x="{px + 44}" y="{py + 118}" width="{pw - 88}" height="24" rx="12" fill="rgba(255,255,255,0.22)"/>
+<text x="{px + pw / 2}" y="{py + 134}" font-size="11.5" font-weight="650" fill="#fff" text-anchor="middle">1º Lote · Pista</text>
+<circle cx="{px + 18}" cy="{py + 166}" r="9" fill="{t['screen']}"/>
+<circle cx="{px + pw - 18}" cy="{py + 166}" r="9" fill="{t['screen']}"/>
+<line x1="{px + 32}" y1="{py + 166}" x2="{px + pw - 32}" y2="{py + 166}" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="{px + 60}" y="{py + 190}" width="{pw - 120}" height="96" rx="12" fill="#fff"/>
+{''.join(f'<g transform="translate(0,-4)">{q}</g>' for q in qr)}
+<text x="{px + pw / 2}" y="{py + 316}" font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle">Apresente na entrada</text>
+"""
+    body = f"""
+{backdrop(t, h, uid, [(160, 120, 200, "pink"), (780, 420, 190, "orange"), (420, 60, 140, "purple")])}
+{glass(t, uid, 24, 24, W - 48, h - 48, 26)}
+{traffic_lights(52, 52)}
+<rect x="300" y="40" width="300" height="24" rx="12" fill="{t['chip']}" stroke="{t['chip_rim']}"/>
+{text(450, 57, "github.com/…/social-delas-prototipo", 12.5, t['muted'], 500, "middle")}
+<line x1="24" y1="78" x2="{W - 24}" y2="78" stroke="{t['chip_rim']}"/>
+{eyebrow(t, tx, 122, "Protótipo para cliente")}
+{text(tx - 2, 164, "Social Delas", 38, t['text'], 700, ls=-1)}
+{text(tx, 190, "Venda de ingressos para uma festa real.", 16, t['muted'], 450)}
+{''.join(rows)}
+{''.join(chips)}
+{phone}
+"""
+    write("project-delas", theme, svg(t, h, body, uid, title))
+
+
 def security(theme):
     t, uid, h = THEMES[theme], "c", 420
     topics = ["fundamentos de redes", "segurança web · OWASP Top 10", "autenticação e sessões",
@@ -406,6 +474,7 @@ if __name__ == "__main__":
         button(th, "projeto", "Ver o projeto", False)
         services(th)
         project(th)
+        project_delas(th)
         security(th)
         approach(th)
         stack(th)

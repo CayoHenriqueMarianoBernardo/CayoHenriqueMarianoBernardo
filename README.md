@@ -24,6 +24,15 @@
 
 <br /><br />
 
+<a href="https://cayohenriquemarianobernardo.github.io/social-delas-prototipo/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-delas-dark.svg" />
+  <img src="assets/project-delas-light.svg" width="100%" alt="Projeto: Social Delas, protótipo de site de venda de ingressos feito para um cliente real, com lotes de ingressos, cupom de desconto, pagamento via PIX, área da cliente, ingresso com QR Code e painel com vendas, pedidos e check-in. Feito com HTML, CSS e JavaScript." />
+</picture>
+</a>
+
+<br /><br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/security-dark.svg" />
   <img src="assets/security-light.svg" width="100%" alt="Cibersegurança: estudando fundamentos de redes, segurança web e OWASP Top 10, autenticação e sessões, análise de vulnerabilidades, Linux e desenvolvimento seguro." />
