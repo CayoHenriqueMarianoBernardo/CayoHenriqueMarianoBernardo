@@ -3,7 +3,7 @@
   <img src="assets/hero-light.svg" width="100%" alt="Olá, eu sou Cayo. Crio sites sob medida. Desenvolvedor web, estudante de cibersegurança, São Paulo. Disponível para novos projetos." />
 </picture>
 
-<a href="https://hik-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-contato-dark.svg" /><img src="assets/btn-contato-light.svg" height="52" alt="Peça seu site" /></picture></a>&nbsp;
+<a href="https://hik-studio.vercel.app/orcamento"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-contato-dark.svg" /><img src="assets/btn-contato-light.svg" height="52" alt="Peça seu site" /></picture></a>&nbsp;
 <a href="https://github.com/CayoHenriqueMarianoBernardo/site-casamento"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-projeto-dark.svg" /><img src="assets/btn-projeto-light.svg" height="52" alt="Ver o projeto" /></picture></a>
 
 <br />
@@ -52,4 +52,4 @@
   <img src="assets/stack-light.svg" width="100%" alt="Ferramentas: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, PostgreSQL, Prisma, Git, Vercel e Linux." />
 </picture>
 
-<p align="center"><sub>Quer um site? <a href="https://hik-portfolio.vercel.app/">Fale comigo</a> e conte sua ideia.</sub></p>
+<p align="center"><sub>Quer um site? <a href="https://hik-studio.vercel.app/agendar">Fale comigo</a> e conte sua ideia.</sub></p>
